@@ -1,0 +1,271 @@
+.rejection-module {
+  padding: 20px;
+  min-height: 80vh;
+  background-color: #f5f5f5;
+}
+
+.rejection-header {
+  margin-bottom: 20px;
+}
+
+.rejection-header h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 10px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-buttons button {
+  padding: 10px 20px;
+  border: none;
+  background: #e9ecef;
+  color: #333;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: normal;
+}
+
+.tab-buttons button.active {
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+}
+
+.tab-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.rejection-form {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.rejection-form h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.form-group {
+  flex: 1;
+  min-width: 200px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #555;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+.read-only {
+  background-color: #f0f0f0;
+  cursor: not-allowed;
+}
+
+.section-title {
+  font-weight: 600;
+  margin: 15px 0;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #eee;
+  color: #333;
+}
+
+.rejection-details {
+  margin-top: 20px;
+}
+
+.rejection-details h4 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.rejection-detail-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+
+.rejection-detail-row .form-group {
+  margin-bottom: 0;
+}
+
+.remove-detail-btn {
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.remove-detail-btn:hover {
+  background-color: #ff7875;
+}
+
+.form-actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.form-actions button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.submit-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+.submit-btn:hover {
+  background-color: #0069d9;
+}
+
+.submit-btn:disabled {
+  background-color: #bfbfbf;
+  cursor: not-allowed;
+}
+
+.cancel-btn {
+  background-color: #6c757d;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #5a6268;
+}
+
+.alert {
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+.alert-danger {
+  background-color: #fff2f0;
+  border: 1px solid #ffccc7;
+  color: #ff4d4f;
+}
+
+.loading {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+
+.rejection-list {
+  width: 100%;
+}
+
+.rejection-list h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.rejection-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow-x: auto;
+  display: block;
+}
+
+.rejection-table th,
+.rejection-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.rejection-table th {
+  background-color: #f2f2f2;
+  font-weight: 600;
+}
+
+.rejection-table tr:hover {
+  background-color: #f9f9f9;
+}
+
+.rejection-table .actions {
+  display: flex;
+  gap: 10px;
+}
+
+.rejection-table .actions button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.rejection-table .actions button.edit-btn {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.rejection-table .actions button.delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.rejection-details-cell {
+  cursor: pointer;
+}
+
+.rejection-details-expanded {
+  background-color: #f9f9f9;
+  padding: 10px 15px;
+  margin-top: 5px;
+  border-radius: 4px;
+}
+
+.rejection-details-item {
+  margin-bottom: 5px;
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.rejection-details-item:last-child {
+  border-bottom: none;
+}

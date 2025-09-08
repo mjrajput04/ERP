@@ -1,0 +1,3 @@
+C:\Users\dell\Desktop\ERP\ERP-BACKEND\ERP-FRONTEND\obj\Debug\erp-frontend.esproj.CoreCompileInputs.cache
+C:\Users\dell\Desktop\ERP-BACKEND\ERP-FRONTEND\obj\Debug\erp-frontend.esproj.CoreCompileInputs.cache
+c:\Users\dell\Desktop\New folder\ERP-BACKEND\ERP-FRONTEND\obj\Debug\erp-frontend.esproj.CoreCompileInputs.cache

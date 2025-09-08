@@ -1,0 +1,259 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  background-color: var(--sidebar-bg);
+  color: var(--text-inverse);
+  transition: width 0.3s ease;
+  z-index: 1000;
+  overflow-y: auto;
+  box-shadow: var(--shadow);
+}
+
+.sidebar.open {
+  width: 280px;
+}
+
+.sidebar.closed {
+  width: 60px;
+}
+
+.sidebar-header {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.sidebar-toggle {
+  background: none;
+  border: none;
+  color: var(--text-inverse);
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.sidebar-toggle:hover {
+  background-color: var(--sidebar-hover);
+}
+
+.sidebar-nav {
+  padding: 1rem 0;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: all 0.2s;
+  border: none;
+  background: none;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 6px;
+  margin: 0.2rem 0.5rem;
+}
+
+.nav-item:hover {
+  background-color: var(--sidebar-hover);
+  color: var(--text-inverse);
+  transform: translateX(4px);
+}
+
+.nav-item.active {
+  background-color: var(--sidebar-active);
+  color: var(--text-inverse);
+  border-right: 3px solid var(--primary-hover);
+}
+
+.nav-item span {
+  margin-left: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.nav-category {
+  margin: 0.5rem 0;
+}
+
+.category-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 6px;
+  margin: 0.2rem 0.5rem;
+}
+
+.category-header:hover {
+  background-color: var(--sidebar-hover);
+  color: var(--text-inverse);
+}
+
+.category-title {
+  display: flex;
+  align-items: center;
+}
+
+.category-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 0.75rem;
+}
+
+.category-indicator.sales {
+  background-color: #e74c3c;
+}
+
+.category-indicator.inventory {
+  background-color: #3498db;
+}
+
+.category-indicator.process {
+  background-color: #f39c12;
+}
+
+.category-indicator.logistics {
+  background-color: #27ae60;
+}
+
+.category-items {
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.category-items.collapsed {
+  display: none;
+}
+
+.sub-item {
+  padding-left: 2rem;
+  font-size: 0.85rem;
+  border-left: 2px solid transparent;
+  margin-left: 1rem;
+}
+
+.sub-item:hover {
+  border-left-color: var(--text-muted);
+}
+
+.sub-item.active {
+  background-color: var(--primary-hover);
+  border-left-color: var(--sidebar-active);
+  border-right: none;
+}
+
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    width: 280px;
+  }
+  
+  .sidebar.open {
+    transform: translateX(0);
+  }
+  
+  .sidebar.closed {
+    transform: translateX(-100%);
+  }
+  
+  .sidebar-overlay {
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+  
+  .sidebar-overlay.show {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  .category-items.collapsed {
+    display: block;
+  }
+  
+  .nav-item,
+  .category-header {
+    padding: 1rem;
+    font-size: 1rem;
+  }
+  
+  .nav-item span {
+    margin-left: 1rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    width: 260px;
+  }
+  
+  .nav-item,
+  .category-header {
+    padding: 0.875rem;
+    font-size: 0.9rem;
+  }
+  
+  .nav-item span {
+    font-size: 0.9rem;
+  }
+  
+  .category-header {
+    font-size: 0.8rem;
+  }
+}
+
+@media (min-width: 769px) {
+  .sidebar-overlay {
+    display: none !important;
+  }
+  
+  .sidebar {
+    transform: none;
+  }
+}
+
+/* Touch-friendly improvements */
+@media (hover: none) and (pointer: coarse) {
+  .nav-item,
+  .category-header,
+  .sidebar-toggle {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .nav-item:hover,
+  .category-header:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,375 @@
+.core-shop {
+  padding: 20px;
+  color: var(--text-primary);
+}
+
+.core-shop-header {
+  margin-bottom: 30px;
+}
+
+.core-shop-header h2 {
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 10px;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.tab-buttons button {
+  padding: 10px 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.tab-buttons button.active {
+  border-bottom-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.tab-buttons button:hover {
+  background-color: var(--bg-hover);
+}
+
+/* Made Cores List */
+.made-cores-list .filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.made-cores-list .filters input {
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  width: 180px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-width: 140px;
+  flex: 1;
+}
+
+.made-cores-list .filters input[type="date"] {
+  width: 160px;
+  min-width: 140px;
+}
+
+.cores-table {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px var(--shadow);
+  border: 1px solid var(--border-color);
+}
+
+.cores-table table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  background: var(--bg-primary);
+}
+
+.cores-table th,
+.cores-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--text-primary);
+}
+
+.cores-table th {
+  background-color: var(--bg-tertiary);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.cores-table tr.shortage {
+  background-color: var(--bg-hover);
+}
+
+.shortage-value {
+  color: var(--success-color);
+  font-weight: 600;
+}
+
+.surplus-value {
+  color: var(--danger-color);
+  font-weight: 600;
+}
+
+/* Core Component Form */
+.core-component-form {
+  max-width: 800px;
+}
+
+.core-component-form .form-group {
+  margin-bottom: 20px;
+}
+
+.core-component-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.core-component-form input,
+.core-component-form select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.materials-section {
+  border: 1px solid var(--border-color);
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+  background-color: var(--bg-tertiary);
+}
+
+.materials-section h4 {
+  margin-bottom: 15px;
+  color: var(--text-primary);
+}
+
+.material-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.material-row select,
+.material-row input {
+  flex: 1;
+}
+
+.material-row button {
+  padding: 8px 12px;
+  background-color: var(--danger-color);
+  color: var(--text-inverse);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-material-btn {
+  background-color: var(--success-color);
+  color: var(--text-inverse);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+.total-amount {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: var(--bg-tertiary);
+  border-radius: 4px;
+  color: var(--text-primary);
+}
+
+.form-actions {
+  margin-top: 20px;
+}
+
+.form-actions button {
+  padding: 12px 24px;
+  background-color: var(--primary-color);
+  color: var(--text-inverse);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.form-actions button:disabled {
+  background-color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+/* Core Material Manager */
+.core-material-manager {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+}
+
+@media (max-width: 992px) {
+  .core-material-manager {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+.material-form {
+  background: var(--bg-primary);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px var(--shadow);
+  height: fit-content;
+  border: 1px solid var(--border-color);
+}
+
+.materials-table {
+  background: var(--bg-primary);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px var(--shadow);
+  border: 1px solid var(--border-color);
+}
+
+.materials-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.materials-table th,
+.materials-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--text-primary);
+}
+
+.materials-table th {
+  background-color: var(--bg-tertiary);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.materials-table button {
+  padding: 6px 12px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.materials-table button:first-child {
+  background-color: var(--warning-color);
+  color: var(--text-primary);
+}
+
+.materials-table button:last-child {
+  background-color: var(--danger-color);
+  color: var(--text-inverse);
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-secondary);
+}
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+  .core-shop {
+    padding: 15px;
+  }
+  
+  .tab-buttons {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  
+  .tab-buttons button {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+  }
+  
+  .made-cores-list .filters {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .made-cores-list .filters input {
+    width: 100%;
+    min-width: auto;
+  }
+  
+  .cores-table table {
+    min-width: 500px;
+    font-size: 0.85rem;
+  }
+  
+  .cores-table th,
+  .cores-table td {
+    padding: 8px;
+  }
+  
+  .material-row {
+    flex-direction: column;
+    gap: 8px;
+    align-items: stretch;
+  }
+  
+  .material-row button {
+    align-self: flex-end;
+    width: auto;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .form-actions button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .core-shop {
+    padding: 10px;
+  }
+  
+  .tab-buttons button {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+  
+  .cores-table table {
+    min-width: 400px;
+    font-size: 0.75rem;
+  }
+  
+  .cores-table th,
+  .cores-table td {
+    padding: 6px;
+  }
+  
+  .materials-section,
+  .material-form,
+  .materials-table {
+    padding: 15px;
+  }
+}
+
+/* Tablet Styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .core-shop {
+    padding: 18px;
+  }
+  
+  .made-cores-list .filters {
+    gap: 12px;
+  }
+  
+  .made-cores-list .filters input {
+    width: 160px;
+  }
+}

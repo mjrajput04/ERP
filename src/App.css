@@ -1,0 +1,29 @@
+.App {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .App {
+    min-width: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .App {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .App {
+    font-size: 16px;
+  }
+}

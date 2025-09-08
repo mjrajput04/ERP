@@ -1,0 +1,341 @@
+.felting-module {
+  padding: 20px;
+  min-height: 80vh;
+  background-color: var(--bg-tertiary);
+}
+
+.felting-header {
+  margin-bottom: 20px;
+}
+
+.felting-header h2 {
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 10px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-buttons button {
+  padding: 10px 20px;
+  border: none;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: normal;
+}
+
+.tab-buttons button.active {
+  background: var(--primary-color);
+  color: var(--text-inverse);
+  font-weight: bold;
+}
+
+.tab-content {
+  background-color: var(--bg-primary);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.felting-form {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.felting-form h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.section-title {
+  margin: 20px 0 15px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-size: 18px;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.form-group {
+  flex: 1;
+  min-width: 200px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.form-group input.read-only {
+  background-color: var(--bg-secondary);
+  cursor: not-allowed;
+}
+
+.form-actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.submit-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  background-color: var(--primary-color);
+  color: var(--text-inverse);
+}
+
+.submit-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+.submit-btn:disabled {
+  background-color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+.alert {
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.alert-danger {
+  background-color: var(--danger-bg);
+  color: var(--danger-color);
+  border: 1px solid var(--danger-border);
+}
+
+.felting-list {
+  width: 100%;
+}
+
+.felting-list h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.filters {
+  margin-bottom: 20px;
+}
+
+.felting-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow-x: auto;
+  display: block;
+}
+
+.felting-table th,
+.felting-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.felting-table th {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.felting-table tr:hover {
+  background-color: var(--bg-tertiary);
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn {
+  background-color: var(--warning-color);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.edit-btn:hover {
+  background-color: var(--warning-hover);
+}
+
+.delete-btn {
+  background-color: var(--danger-color);
+  color: var(--text-inverse);
+  border: none;
+  border-radius: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.delete-btn:hover {
+  background-color: var(--danger-hover);
+}
+
+.loading {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.no-records {
+  text-align: center;
+  padding: 20px;
+  color: var(--text-muted);
+}
+
+/* Rejection entries styling */
+.rejection-entries {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: var(--bg-tertiary);
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+}
+
+.rejection-entries h4 {
+  margin: 0 0 15px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-size: 18px;
+}
+
+.rejection-entry {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+  align-items: flex-end;
+}
+
+.rejection-entry .form-group {
+  margin-bottom: 0;
+}
+
+.add-rejection-btn {
+  background-color: var(--success-color);
+  color: var(--text-inverse);
+  border: none;
+  border-radius: 4px;
+  padding: 8px 15px;
+  margin-top: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+}
+
+.add-rejection-btn:hover {
+  background-color: var(--success-hover);
+}
+
+.remove-rejection-btn {
+  background-color: var(--danger-color);
+  color: var(--text-inverse);
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.remove-rejection-btn:hover {
+  background-color: var(--danger-hover);
+}
+
+.rejection-summary {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.expandable-row {
+  cursor: pointer;
+}
+
+.expanded-content {
+  background-color: var(--bg-tertiary);
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 5px;
+}
+
+.expanded-content ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.expanded-content li {
+  margin-bottom: 5px;
+}
+
+/* Dropdown styles */
+.part-id-combo {
+  position: relative;
+}
+
+.dropdown-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-top: none;
+  border-radius: 0 0 4px 4px;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.dropdown-item {
+  padding: 8px 12px;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.dropdown-item:hover {
+  background-color: var(--bg-tertiary);
+}
+
+.dropdown-item:last-child {
+  border-bottom: none;
+}

@@ -1,0 +1,335 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Light Theme Variables */
+:root[data-theme="light"] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-tertiary: #e9ecef;
+  --bg-hover: #e2e6ea;
+  --bg-active: #dee2e6;
+  
+  --text-primary: #212529;
+  --text-secondary: #6c757d;
+  --text-muted: #adb5bd;
+  --text-inverse: #ffffff;
+  
+  --primary-color: #0d6efd;
+  --primary-hover: #0b5ed7;
+  --success-color: #198754;
+  --warning-color: #fd7e14;
+  --danger-color: #dc3545;
+  --info-color: #0dcaf0;
+  
+  --border-color: #dee2e6;
+  --border-light: #e9ecef;
+  --border-dark: #adb5bd;
+  
+  --shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  --shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+  
+  --sidebar-bg: #2c3e50;
+  --sidebar-hover: #34495e;
+  --sidebar-active: #3498db;
+  --header-bg: #343a40;
+}
+
+/* Dark Theme Variables */
+:root[data-theme="dark"] {
+  --bg-primary: #1a1d23;
+  --bg-secondary: #212529;
+  --bg-tertiary: #2d3238;
+  --bg-hover: #343a40;
+  --bg-active: #495057;
+  
+  --text-primary: #f8f9fa;
+  --text-secondary: #adb5bd;
+  --text-muted: #6c757d;
+  --text-inverse: #212529;
+  
+  --primary-color: #0d6efd;
+  --primary-hover: #3d8bfd;
+  --success-color: #198754;
+  --warning-color: #fd7e14;
+  --danger-color: #dc3545;
+  --info-color: #0dcaf0;
+  
+  --border-color: #495057;
+  --border-light: #343a40;
+  --border-dark: #6c757d;
+  
+  --shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.3);
+  --shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.5);
+  
+  --sidebar-bg: #1e2329;
+  --sidebar-hover: #2d3238;
+  --sidebar-active: #0d6efd;
+  --header-bg: #1a1d23;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+a {
+  font-weight: 500;
+  color: var(--primary-color);
+  text-decoration: inherit;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--primary-hover);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  margin-top: 0;
+}
+
+button {
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+button:hover {
+  background-color: var(--bg-hover);
+  border-color: var(--border-dark);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* Global Form Elements */
+input, textarea, select {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 4px;
+  padding: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25) !important;
+}
+
+/* Global Container Styles */
+.modal-overlay {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+.no-products,
+.no-purchase-orders,
+.no-production-plans,
+.loading,
+.error {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.error {
+  color: var(--danger-color) !important;
+  border-color: var(--danger-color) !important;
+}
+
+/* Global Table Styles */
+table {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+table th {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+table td {
+  color: var(--text-primary) !important;
+  border-color: var(--border-light) !important;
+}
+
+table tr:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* Specific table classes */
+.table,
+.product-table,
+.po-table,
+.plan-table,
+.po-items-table {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+.table th,
+.product-table th,
+.po-table th,
+.plan-table th,
+.po-items-table th {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.table td,
+.product-table td,
+.po-table td,
+.plan-table td,
+.po-items-table td {
+  color: var(--text-primary) !important;
+  border-color: var(--border-light) !important;
+}
+
+.table tr:hover,
+.product-table tr:hover,
+.po-table tr:hover,
+.plan-table tr:hover,
+.po-items-table tr:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* Global Card and Container Styles */
+.card,
+.plan-list-container,
+.po-list-container,
+.products-container,
+.product-form-modal,
+.po-form-modal,
+.po-view-modal {
+  background-color: var(--bg-primary) !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: var(--shadow-sm) !important;
+  color: var(--text-primary) !important;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-secondary);
+}
+
+/* Global Component Overrides */
+.dashboard,
+.melting-module,
+.core-shop,
+.store-management {
+  background-color: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+}
+
+.tab-content,
+.modal-content,
+.material-form,
+.materials-table,
+.cores-table table,
+.batches-table,
+.store-table {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.tab-buttons button,
+.store-tab {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.tab-buttons button.active,
+.store-tab.active {
+  background-color: var(--primary-color) !important;
+  color: var(--text-inverse) !important;
+}
+
+.materials-section,
+.tips-section {
+  background-color: var(--bg-tertiary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.cores-table th,
+.batches-table th,
+.store-table th,
+.materials-table th {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+}
+
+.cores-table td,
+.batches-table td,
+.store-table td,
+.materials-table td {
+  color: var(--text-primary) !important;
+  border-bottom: 1px solid var(--border-light) !important;
+}
+
+.cores-table tr:hover,
+.batches-table tr:hover,
+.store-table tr:hover,
+.materials-table tr:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* Global Search and Form Styles */
+.search-input,
+.search-bar input {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.search-bar {
+  background-color: var(--bg-tertiary) !important;
+}
+
+/* Global Modal Styles */
+.modal-header {
+  background-color: var(--bg-tertiary) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+.modal-header h3 {
+  color: var(--text-primary) !important;
+}
+
+.modal-footer {
+  background-color: var(--bg-tertiary) !important;
+  border-top: 1px solid var(--border-color) !important;
+}

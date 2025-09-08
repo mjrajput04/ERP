@@ -1,0 +1,212 @@
+.inventory-management {
+  padding: 20px;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.tabs {
+  display: flex;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tab {
+  padding: 10px 20px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  font-size: 16px;
+  color: var(--text-primary) !important;
+  transition: all 0.2s ease;
+  margin-right: 5px;
+  border-radius: 4px 4px 0 0;
+}
+
+.tab.active {
+  background: var(--bg-primary);
+  border-bottom-color: var(--primary-color);
+  color: var(--primary-color) !important;
+  font-weight: bold;
+  border-bottom-width: 3px;
+}
+
+.tab:hover {
+  background: var(--bg-hover);
+  color: var(--primary-hover) !important;
+}
+
+.inventory-form {
+  background: var(--bg-primary);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  flex: 1;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: var(--text-primary);
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+}
+
+.form-actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.submit-btn {
+  background: var(--primary-color);
+  color: var(--text-inverse);
+  padding: 10px 30px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: var(--primary-hover);
+}
+
+.inventory-list {
+  background: var(--bg-primary);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+.inventory-form h3,
+.inventory-list h3,
+.inventory-management h1,
+.inventory-management h2,
+.inventory-management h3,
+.inventory-management h4,
+.inventory-management h5,
+.inventory-management h6,
+.inventory-management p,
+.inventory-management span,
+.inventory-management div {
+  color: var(--text-primary) !important;
+}
+
+.inventory-form h3,
+.inventory-list h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.inventory-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: var(--bg-primary);
+}
+
+.inventory-table th,
+.inventory-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--text-primary);
+}
+
+.inventory-table th {
+  background: var(--bg-tertiary);
+  font-weight: bold;
+}
+
+.inventory-table tr:hover {
+  background-color: var(--bg-hover);
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.ok {
+  background: var(--success-color);
+  color: var(--text-inverse);
+}
+
+.status.reject {
+  background: var(--danger-color);
+  color: var(--text-inverse);
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn {
+  background: var(--success-color);
+  color: var(--text-inverse);
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.2s ease;
+}
+
+.delete-btn {
+  background: var(--danger-color);
+  color: var(--text-inverse);
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.2s ease;
+}
+
+.edit-btn:hover {
+  background: #157347;
+}
+
+.delete-btn:hover {
+  background: #b02a37;
+}
+
+.no-records {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-muted);
+  font-style: italic;
+}

@@ -1,0 +1,140 @@
+/* COMPREHENSIVE THEME OVERRIDE - FORCE ALL ELEMENTS TO USE THEME VARIABLES */
+
+/* Main containers */
+* {
+  color: var(--text-primary) !important;
+}
+
+div, section, main, article, aside, header, footer, nav {
+  background-color: var(--bg-secondary) !important;
+}
+
+/* All tables */
+table, .table, .product-table, .po-table, .plan-table, .po-items-table, 
+.store-table, .cores-table, .batches-table, .materials-table, 
+.dispatch-list-table, .dispatch-items-table {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+table th, .table th, .product-table th, .po-table th, .plan-table th, 
+.po-items-table th, .store-table th, .cores-table th, .batches-table th, 
+.materials-table th, .dispatch-list-table th, .dispatch-items-table th {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+table td, .table td, .product-table td, .po-table td, .plan-table td, 
+.po-items-table td, .store-table td, .cores-table td, .batches-table td, 
+.materials-table td, .dispatch-list-table td, .dispatch-items-table td {
+  color: var(--text-primary) !important;
+  border-color: var(--border-light) !important;
+}
+
+table tr:hover, .table tr:hover, .product-table tr:hover, .po-table tr:hover, 
+.plan-table tr:hover, .po-items-table tr:hover, .store-table tr:hover, 
+.cores-table tr:hover, .batches-table tr:hover, .materials-table tr:hover, 
+.dispatch-list-table tr:hover, .dispatch-items-table tr:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* All forms and inputs */
+input, textarea, select, .form-control {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+input:focus, textarea:focus, select:focus, .form-control:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25) !important;
+}
+
+/* All labels */
+label, .form-label {
+  color: var(--text-primary) !important;
+}
+
+/* All buttons - preserve specific colors but ensure visibility */
+button {
+  color: var(--text-inverse) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+/* All modals and containers */
+.modal-content, .modal-backdrop, .plan-form-modal, .po-form-modal, 
+.po-view-modal, .product-form-modal, .tab-content, .material-form, 
+.materials-table, .plan-list-container, .po-list-container, 
+.dispatch-modal-content, .dispatch-container, .dispatch-form {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+/* Tab buttons */
+.tab-buttons button, .store-tab {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.tab-buttons button.active, .store-tab.active {
+  background-color: var(--primary-color) !important;
+  color: var(--text-inverse) !important;
+}
+
+.tab-buttons button:hover, .store-tab:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+/* Sections */
+.materials-section, .tips-section, .total-amount {
+  background-color: var(--bg-tertiary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+/* Headers and titles */
+h1, h2, h3, h4, h5, h6, .section-title, .modal-title {
+  color: var(--text-primary) !important;
+}
+
+/* Search bars */
+.search-input, .search-bar, .search-bar input {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+/* Loading and error states */
+.loading, .no-data, .no-items, .no-products, .no-purchase-orders, .no-production-plans {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.error {
+  color: var(--danger-color) !important;
+  background-color: var(--bg-primary) !important;
+  border: 1px solid var(--danger-color) !important;
+}
+
+/* Special cases for specific components */
+.dashboard, .melting-module, .core-shop, .store-management {
+  background-color: var(--bg-secondary) !important;
+}
+
+/* Override any remaining hardcoded backgrounds */
+[style*="background"] {
+  background-color: var(--bg-primary) !important;
+}
+
+[style*="color"] {
+  color: var(--text-primary) !important;
+}
+
+/* Login page isolation - remove background from welcome content */
+.welcome-content {
+  background: transparent !important;
+}

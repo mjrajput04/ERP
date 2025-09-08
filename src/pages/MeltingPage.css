@@ -1,0 +1,20 @@
+.melting-page {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.melting-page-header {
+  margin-bottom: 20px;
+}
+
+.melting-page-header h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.melting-page-content {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+}

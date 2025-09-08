@@ -1,0 +1,340 @@
+.dispatch-container {
+  padding: 20px;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.dispatch-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dispatch-form {
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 20px;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
+}
+
+.dispatch-form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.dispatch-form-group {
+  flex: 1;
+}
+
+.dispatch-form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.dispatch-form-group input,
+.dispatch-form-group select,
+.dispatch-form-group textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.dispatch-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: var(--bg-primary);
+}
+
+.dispatch-items-table th,
+.dispatch-items-table td {
+  border: 1px solid var(--border-color);
+  padding: 8px;
+  text-align: left;
+  color: var(--text-primary);
+}
+
+.dispatch-items-table th {
+  background-color: var(--bg-tertiary);
+}
+
+.dispatch-items-table tr:nth-child(even) {
+  background-color: var(--bg-secondary);
+}
+
+.dispatch-items-table tr:hover {
+  background-color: var(--bg-hover);
+}
+
+.dispatch-add-item-btn {
+  margin-top: 10px;
+  padding: 5px 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dispatch-add-item-btn:hover {
+  background-color: #45a049;
+}
+
+.dispatch-remove-item-btn {
+  padding: 3px 8px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dispatch-remove-item-btn:hover {
+  background-color: #d32f2f;
+}
+
+.dispatch-submit-btn {
+  padding: 10px 15px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+.dispatch-submit-btn:hover {
+  background-color: #0b7dda;
+}
+
+.dispatch-cancel-btn {
+  padding: 10px 15px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+  margin-left: 10px;
+}
+
+.dispatch-cancel-btn:hover {
+  background-color: #d32f2f;
+}
+
+.dispatch-list-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-primary);
+}
+
+.dispatch-list-table th,
+.dispatch-list-table td {
+  border: 1px solid var(--border-color);
+  padding: 8px;
+  text-align: left;
+  color: var(--text-primary);
+}
+
+.dispatch-list-table th {
+  background-color: var(--bg-tertiary);
+  position: sticky;
+  top: 0;
+}
+
+.dispatch-list-table tr:nth-child(even) {
+  background-color: var(--bg-secondary);
+}
+
+.dispatch-list-table tr:hover {
+  background-color: var(--bg-hover);
+}
+
+.dispatch-action-btn {
+  padding: 5px 10px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dispatch-view-btn {
+  background-color: #2196F3;
+  color: white;
+}
+
+.dispatch-view-btn:hover {
+  background-color: #0b7dda;
+}
+
+.dispatch-edit-btn {
+  background-color: #FFC107;
+  color: black;
+}
+
+.dispatch-edit-btn:hover {
+  background-color: #e6ac00;
+}
+
+.dispatch-delete-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.dispatch-delete-btn:hover {
+  background-color: #d32f2f;
+}
+
+.dispatch-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.dispatch-modal-content {
+  background-color: var(--bg-primary);
+  padding: 20px;
+  border-radius: 8px;
+  width: 80%;
+  max-width: 800px;
+  max-height: 80vh;
+  overflow-y: auto;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-lg);
+}
+
+.dispatch-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+}
+
+.dispatch-modal-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--text-primary);
+}
+
+.dispatch-modal-body {
+  margin-bottom: 15px;
+  color: var(--text-primary);
+}
+
+.dispatch-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px solid var(--border-color);
+  padding-top: 10px;
+}
+
+.dispatch-error {
+  color: #f44336;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.dispatch-success {
+  color: #4CAF50;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.dispatch-customer-info {
+  padding: 12px 15px;
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+}
+
+.dispatch-customer-info p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.dispatch-customer-info strong {
+  font-weight: 600;
+  margin-right: 5px;
+  color: var(--text-primary);
+}
+
+.dispatch-filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: var(--bg-tertiary);
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.dispatch-filter-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.dispatch-filter-group label {
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.dispatch-filter-group input,
+.dispatch-filter-group select {
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.dispatch-filter-btn {
+  padding: 8px 15px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.dispatch-filter-btn:hover {
+  background-color: #0b7dda;
+}
+
+.dispatch-clear-btn {
+  padding: 8px 15px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.dispatch-clear-btn:hover {
+  background-color: #d32f2f;
+}
